@@ -57,7 +57,7 @@ unsigned long lastA = 0, lastB = 0;
 unsigned long t_caudal = 0;     
 unsigned long t_log = 0; 
 
-bool masterRiegoAutoHabilitado = false;
+bool masterRiegoAutoHabilitado = true;
 
 void IRAM_ATTR isoA() { pulsosA++; }
 void IRAM_ATTR isoB() { pulsosB++; }
